@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "#": "minecraft:iron_shovel",
+    "X": "#minecraft:diamond_tool_materials",
+    "@": "minecraft:golden_shovel"
+  },
+  "pattern": [
+    "X",
+    "#",
+    "@"
+  ],
+  "result": {
+    "id": "minecraft:diamond_shovel"
+  }
+}

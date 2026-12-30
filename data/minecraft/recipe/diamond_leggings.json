@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "X": "minecraft:diamond_block",
+    "#": "minecraft:iron_leggings",
+    "@": "minecraft:golden_leggings"
+  },
+  "pattern": [
+    "XXX",
+    "X#X",
+    "X@X"
+  ],
+  "result": {
+    "id": "minecraft:diamond_leggings"
+  }
+}

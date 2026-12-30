@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "X": "minecraft:gold_ingot",
+    "#": "minecraft:copper_boots"
+  },
+  "pattern": [
+    "X#X",
+    "X X"
+  ],
+  "result": {
+    "id": "minecraft:golden_boots"
+  }
+}

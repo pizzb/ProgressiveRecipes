@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "#": "minecraft:iron_spear",
+    "X": "#minecraft:diamond_tool_materials",
+    "@": "minecraft:golden_spear"
+  },
+  "pattern": [
+    "  X",
+    " # ",
+    "@  "
+  ],
+  "result": {
+    "id": "minecraft:diamond_spear"
+  }
+}
